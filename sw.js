@@ -1,6 +1,6 @@
 /* Service worker: deixa o app instalável e abrindo mesmo sem internet.
    Os dados dos clientes NUNCA ficam neste cache (vêm sempre do Supabase). */
-const VERSION = '1.0.3';
+const VERSION = '1.0.4';
 const CACHE = 'painel-' + VERSION;
 const CORE = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
