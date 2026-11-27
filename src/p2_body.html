@@ -1,0 +1,29 @@
+<div class="app" id="app">
+  <aside class="side" id="side" aria-label="Menu principal">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
+      <div><b>Painel de Clientes</b><small>Sites · Domínios · Hospedagem</small></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sp"></div>
+    <div class="sidebox">
+      <label class="row between" for="privSw"><span><b style="font-weight:500">Modo privacidade</b><br><small class="muted">Oculta CPF, contatos e valores</small></span>
+        <span class="sw"><input type="checkbox" id="privSw" role="switch"><i></i></span></label>
+      <div class="muted" id="whoami" style="font-size:12px"></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="ibtn menu-btn" id="menuBtn" aria-label="Abrir menu"></button>
+      <h1 id="pageTitle"></h1>
+      <div class="acts" id="pageActs"></div>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle"></aside>
+<div class="modal" id="modal" role="alertdialog" aria-modal="true"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="lock" id="lock"><div class="mbox"><div class="logo" aria-hidden="true"></div><h3>Tela protegida</h3><p>Por segurança, os dados foram ocultados por inatividade.</p><button class="btn primary" id="unlock">Continuar</button></div></div>
